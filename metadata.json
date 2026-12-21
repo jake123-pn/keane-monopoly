@@ -1,0 +1,6 @@
+{
+  "name": "Biashara Kenya",
+  "description": "A Kenyan edition Monopoly board game across Nairobi, the Coast, and the Rift Valley played in Kenyan Shillings (KSh), with live online rooms and voice chat.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
